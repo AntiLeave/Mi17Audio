@@ -1,5 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!--refactor by HLMC-->
+<!--dolby-dax-editor-meta:eyJ2ZXJzaW9uIjoxLCJ0dW5pbmdzIjp7InNwZWFrZXJfbGFuZHNjYXBlIjp7ImVuYWJsZWQiOnRydWUsImRldmljZUlkVGVtcGxhdGUiOiJzcGVha2VyX3tsZXZlbH0iLCJydWxlSW5wdXRzIjp7ImRhdGFbMF0vdmlydHVhbC1iYXNzLW92ZXJhbGwtZ2FpblswXUB2YWx1ZSI6ImxldmVsICogMiAtIDIiLCJkYXRhWzBdL3ZpcnR1YWwtYmFzcy1zbG9wZS1nYWluWzBdQHZhbHVlIjoibGV2ZWwgKiAyIC0gMiIsImRhdGFbMF0vdmlydHVhbC1iYXNzLWhhcm1nYWluc1swXUB2YWx1ZSI6ImJhc2UubWFwKCh2LCBpKSA9PiBbMCwgMV0uaW5jbHVkZXMoaSkgPyB2ICsgKGxldmVsIC0gNykgKiAyIDogdikiLCJkYXRhWzBdL3ZpcnR1YWwtYmFzcy1oeWJnYWluc1swXUB2YWx1ZSI6ImJhc2UubWFwKCh2LCBpKSA9PiBbMCwgMSwgMl0uaW5jbHVkZXMoaSkgPyB2ICsgKGxldmVsIC0gNykgKiAyIDogdikifX19fQ==-->
 <device_data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <format_version major="3" minor="9" maintenance="1"/>
   <tool_version major="3" minor="18" maintenance="0"/>
@@ -396,10 +397,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -419,13 +420,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="12"/>
+      <virtual-bass-slope-gain value="12"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="32,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="32,64,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="48,32,16,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -442,7 +443,7 @@
       <volume-leveler-compressor-enable value="false"/>
       <bass-extraction-enable value="false"/>
       <complex-equalizer-enable value="true"/>
-      <regulator-enable value="true"/>
+      <regulator-enable value="false"/>
       <regulator-speaker-dist-enable value="true"/>
       <regulator-sibilance-suppress-enable value="true"/>
       <bass-mbdrc-enable value="false"/>
@@ -502,10 +503,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -525,13 +526,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="28"/>
+      <virtual-bass-slope-gain value="28"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="0,50,20,0,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="40,12,0,0,0,0"/>
+      <virtual-bass-harmgains value="48,80,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="64,48,32,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -548,7 +549,7 @@
       <volume-leveler-compressor-enable value="false"/>
       <bass-extraction-enable value="false"/>
       <complex-equalizer-enable value="true"/>
-      <regulator-enable value="true"/>
+      <regulator-enable value="false"/>
       <regulator-speaker-dist-enable value="true"/>
       <regulator-sibilance-suppress-enable value="true"/>
       <bass-mbdrc-enable value="false"/>
@@ -608,10 +609,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -631,13 +632,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="26"/>
+      <virtual-bass-slope-gain value="26"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="0,60,30,0,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="50,20,0,0,0,0"/>
+      <virtual-bass-harmgains value="46,78,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="62,46,30,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -709,10 +710,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -732,13 +733,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="24"/>
+      <virtual-bass-slope-gain value="24"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="0,70,40,10,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="60,30,10,0,0,0"/>
+      <virtual-bass-harmgains value="44,76,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="60,44,28,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -810,10 +811,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -833,13 +834,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="22"/>
+      <virtual-bass-slope-gain value="22"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="0,80,50,20,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="70,32,10,0,0,0"/>
+      <virtual-bass-harmgains value="42,74,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="58,42,26,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -911,10 +912,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -934,13 +935,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="20"/>
+      <virtual-bass-slope-gain value="20"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="6,90,60,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="74,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="40,72,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="56,40,24,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1012,10 +1013,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1035,13 +1036,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="18"/>
+      <virtual-bass-slope-gain value="18"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="12,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="38,70,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="54,38,22,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1113,10 +1114,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1136,13 +1137,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="16"/>
+      <virtual-bass-slope-gain value="16"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="18,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="36,68,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="52,36,20,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1214,10 +1215,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1237,13 +1238,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="14"/>
+      <virtual-bass-slope-gain value="14"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="24,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="34,66,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="50,34,18,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1315,10 +1316,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1338,13 +1339,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="12"/>
+      <virtual-bass-slope-gain value="12"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="30,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="32,64,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="48,32,16,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1416,10 +1417,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1439,13 +1440,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="5"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="10"/>
+      <virtual-bass-slope-gain value="10"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="36,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="30,62,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="46,30,14,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1517,10 +1518,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1540,13 +1541,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="8"/>
+      <virtual-bass-slope-gain value="8"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="42,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="28,60,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="44,28,12,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1563,7 +1564,7 @@
       <volume-leveler-compressor-enable value="false"/>
       <bass-extraction-enable value="false"/>
       <complex-equalizer-enable value="true"/>
-      <regulator-enable value="true"/>
+      <regulator-enable value="false"/>
       <regulator-speaker-dist-enable value="true"/>
       <regulator-sibilance-suppress-enable value="true"/>
       <bass-mbdrc-enable value="false"/>
@@ -1623,10 +1624,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1646,13 +1647,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="0"/>
-      <virtual-bass-slope-gain value="0"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="6"/>
+      <virtual-bass-slope-gain value="6"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="48,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="26,58,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="42,26,10,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1669,7 +1670,7 @@
       <volume-leveler-compressor-enable value="false"/>
       <bass-extraction-enable value="false"/>
       <complex-equalizer-enable value="true"/>
-      <regulator-enable value="true"/>
+      <regulator-enable value="false"/>
       <regulator-speaker-dist-enable value="true"/>
       <regulator-sibilance-suppress-enable value="true"/>
       <bass-mbdrc-enable value="false"/>
@@ -1729,10 +1730,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1752,13 +1753,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="10"/>
-      <virtual-bass-slope-gain value="10"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="4"/>
+      <virtual-bass-slope-gain value="4"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="54,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="24,56,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="40,24,8,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1775,7 +1776,7 @@
       <volume-leveler-compressor-enable value="false"/>
       <bass-extraction-enable value="false"/>
       <complex-equalizer-enable value="true"/>
-      <regulator-enable value="true"/>
+      <regulator-enable value="false"/>
       <regulator-speaker-dist-enable value="true"/>
       <regulator-sibilance-suppress-enable value="true"/>
       <bass-mbdrc-enable value="false"/>
@@ -1835,10 +1836,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1858,13 +1859,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="20"/>
-      <virtual-bass-slope-gain value="20"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="2"/>
+      <virtual-bass-slope-gain value="2"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="62,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="22,54,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="38,22,6,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1881,7 +1882,7 @@
       <volume-leveler-compressor-enable value="false"/>
       <bass-extraction-enable value="false"/>
       <complex-equalizer-enable value="true"/>
-      <regulator-enable value="true"/>
+      <regulator-enable value="false"/>
       <regulator-speaker-dist-enable value="true"/>
       <regulator-sibilance-suppress-enable value="true"/>
       <bass-mbdrc-enable value="false"/>
@@ -1941,10 +1942,10 @@
       </regulator-tuning>
       <regulator-sibilance-suppress-amounts-left value="-375,-375,-440,-436,-425,-433"/>
       <regulator-sibilance-suppress-amounts-right value="-378,-375,-440,-436,-425,-429"/>
-      <bass-enhancer-boost value="84"/>
+      <bass-enhancer-boost value="67"/>
       <bass-enhancer-cutoff-frequency value="457"/>
       <bass-enhancer-width value="16"/>
-      <bass-extraction-cutoff-frequency value="200"/>
+      <bass-extraction-cutoff-frequency value="160"/>
       <complex-equalizer-tuning-left value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,6553,0,32767,0,32767,0,32767,0,24247,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,20315,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <complex-equalizer-tuning-right value="0,32767,0,32767,0,32767,0,32767,0,25558,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,23592,0,21626,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0,32767,0"/>
       <height-filter-mode value="1"/>
@@ -1964,13 +1965,13 @@
       <regulator-stress-amount value="240,240,96,96"/>
       <regulator-distortion-slope value="16"/>
       <virtual-bass-mode value="3"/>
-      <virtual-bass-overall-gain value="30"/>
-      <virtual-bass-slope-gain value="30"/>
-      <virtual-bass-mix-freqs frequency_low="94" frequency_high="469"/>
-      <virtual-bass-src-freqs frequency_low="35" frequency_high="94"/>
+      <virtual-bass-overall-gain value="0"/>
+      <virtual-bass-slope-gain value="0"/>
+      <virtual-bass-mix-freqs frequency_low="114" frequency_high="469"/>
+      <virtual-bass-src-freqs frequency_low="35" frequency_high="114"/>
       <virtual-bass-subgains harmonic_2="-32" harmonic_3="-144" harmonic_4="-192"/>
-      <virtual-bass-harmgains value="70,96,64,32,0,0,0,0,0"/>
-      <virtual-bass-hybgains value="80,48,16,0,0,0"/>
+      <virtual-bass-harmgains value="20,52,32,16,0,0,0,0,0"/>
+      <virtual-bass-hybgains value="36,20,4,0,0,0"/>
       <virtual-bass-rolloff-gain value="-8"/>
       <virtual-bass-blend-linear-gain value="16"/>
       <virtual-bass-blend-linear-gain-separated value="10,10"/>
@@ -1987,7 +1988,7 @@
       <volume-leveler-compressor-enable value="false"/>
       <bass-extraction-enable value="false"/>
       <complex-equalizer-enable value="true"/>
-      <regulator-enable value="true"/>
+      <regulator-enable value="false"/>
       <regulator-speaker-dist-enable value="true"/>
       <regulator-sibilance-suppress-enable value="true"/>
       <bass-mbdrc-enable value="false"/>
