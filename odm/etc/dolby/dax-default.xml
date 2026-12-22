@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <!--refactor by HLMC-->
-<!--dolby-dax-editor-meta:eyJ2ZXJzaW9uIjoxLCJ0dW5pbmdzIjp7InNwZWFrZXJfbGFuZHNjYXBlIjp7ImVuYWJsZWQiOnRydWUsImRldmljZUlkVGVtcGxhdGUiOiJzcGVha2VyX3tsZXZlbH0iLCJydWxlSW5wdXRzIjp7ImRhdGFbMF0vdmlydHVhbC1iYXNzLW92ZXJhbGwtZ2FpblswXUB2YWx1ZSI6ImxldmVsICogMiAtIDIiLCJkYXRhWzBdL3ZpcnR1YWwtYmFzcy1zbG9wZS1nYWluWzBdQHZhbHVlIjoibGV2ZWwgKiAyIC0gMiIsImRhdGFbMF0vdmlydHVhbC1iYXNzLWhhcm1nYWluc1swXUB2YWx1ZSI6ImJhc2UubWFwKCh2LCBpKSA9PiBbMCwgMV0uaW5jbHVkZXMoaSkgPyB2ICsgKGxldmVsIC0gNykgKiAyIDogdikiLCJkYXRhWzBdL3ZpcnR1YWwtYmFzcy1oeWJnYWluc1swXUB2YWx1ZSI6ImJhc2UubWFwKCh2LCBpKSA9PiBbMCwgMSwgMl0uaW5jbHVkZXMoaSkgPyB2ICsgKGxldmVsIC0gNykgKiAyIDogdikifX19fQ==-->
+<!--dolby-dax-editor-meta:eyJ2ZXJzaW9uIjoxLCJ0dW5pbmdzIjp7InNwZWFrZXJfbGFuZHNjYXBlIjp7ImVuYWJsZWQiOnRydWUsImRldmljZUlkVGVtcGxhdGUiOiJzcGVha2VyX3tsZXZlbH0iLCJydWxlSW5wdXRzIjp7ImRhdGFbMF0vdmlydHVhbC1iYXNzLW92ZXJhbGwtZ2FpblswXUB2YWx1ZSI6ImxldmVsICogMiAtIDIiLCJkYXRhWzBdL3ZpcnR1YWwtYmFzcy1zbG9wZS1nYWluWzBdQHZhbHVlIjoibGV2ZWwgKiAyIC0gMiIsImRhdGFbMF0vdmlydHVhbC1iYXNzLWhhcm1nYWluc1swXUB2YWx1ZSI6ImJhc2UubWFwKCh2LCBpKSA9PiBbMCwgMV0uaW5jbHVkZXMoaSkgPyB2ICsgKGxldmVsIC0gNykgKiAyIDogdikiLCJkYXRhWzBdL3ZpcnR1YWwtYmFzcy1oeWJnYWluc1swXUB2YWx1ZSI6ImJhc2UubWFwKCh2LCBpKSA9PiBbMCwgMSwgMl0uaW5jbHVkZXMoaSkgPyB2ICsgKGxldmVsIC0gNykgKiAyIDogdikiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclswXUBnYWluX2xlZnQiOiJiYXNlICsgKDcgLSBsZXZlbCkgKiAyMCIsImRhdGFbMF0vYXVkaW8tb3B0aW1pemVyLWJhbmRzWzBdL2JhbmRfb3B0aW1pemVyWzBdQGdhaW5fcmlnaHQiOiJiYXNlICsgKDcgLSBsZXZlbCkgKiAyMCIsImRhdGFbMF0vYXVkaW8tb3B0aW1pemVyLWJhbmRzWzBdL2JhbmRfb3B0aW1pemVyWzFdQGdhaW5fbGVmdCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDE2IiwiZGF0YVswXS9hdWRpby1vcHRpbWl6ZXItYmFuZHNbMF0vYmFuZF9vcHRpbWl6ZXJbMl1AZ2Fpbl9sZWZ0IjoiYmFzZSArICg3IC0gbGV2ZWwpICogMTMiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclszXUBnYWluX2xlZnQiOiJiYXNlICsgKDcgLSBsZXZlbCkgKiAxMCIsImRhdGFbMF0vYXVkaW8tb3B0aW1pemVyLWJhbmRzWzBdL2JhbmRfb3B0aW1pemVyWzRdQGdhaW5fbGVmdCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDgiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplcls1XUBnYWluX2xlZnQiOiJiYXNlICsgKDcgLSBsZXZlbCkgKiA2IiwiZGF0YVswXS9hdWRpby1vcHRpbWl6ZXItYmFuZHNbMF0vYmFuZF9vcHRpbWl6ZXJbNl1AZ2Fpbl9sZWZ0IjoiYmFzZSArICg3IC0gbGV2ZWwpICogNCIsImRhdGFbMF0vYXVkaW8tb3B0aW1pemVyLWJhbmRzWzBdL2JhbmRfb3B0aW1pemVyWzEyXUBnYWluX2xlZnQiOiJiYXNlICsgKDcgLSBsZXZlbCkgKiAxIiwiZGF0YVswXS9hdWRpby1vcHRpbWl6ZXItYmFuZHNbMF0vYmFuZF9vcHRpbWl6ZXJbMTNdQGdhaW5fbGVmdCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDIiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxNF1AZ2Fpbl9sZWZ0IjoiYmFzZSArICg3IC0gbGV2ZWwpICogMyIsImRhdGFbMF0vYXVkaW8tb3B0aW1pemVyLWJhbmRzWzBdL2JhbmRfb3B0aW1pemVyWzE1XUBnYWluX2xlZnQiOiJiYXNlICsgKDcgLSBsZXZlbCkgKiA0IiwiZGF0YVswXS9hdWRpby1vcHRpbWl6ZXItYmFuZHNbMF0vYmFuZF9vcHRpbWl6ZXJbMTZdQGdhaW5fbGVmdCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDUiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxN11AZ2Fpbl9sZWZ0IjoiYmFzZSArICg3IC0gbGV2ZWwpICogNiIsImRhdGFbMF0vYXVkaW8tb3B0aW1pemVyLWJhbmRzWzBdL2JhbmRfb3B0aW1pemVyWzE4XUBnYWluX2xlZnQiOiJiYXNlICsgKDcgLSBsZXZlbCkgKiA1IiwiZGF0YVswXS9hdWRpby1vcHRpbWl6ZXItYmFuZHNbMF0vYmFuZF9vcHRpbWl6ZXJbMTldQGdhaW5fbGVmdCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDMiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxXUBnYWluX3JpZ2h0IjoiYmFzZSArICg3IC0gbGV2ZWwpICogMTYiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsyXUBnYWluX3JpZ2h0IjoiYmFzZSArICg3IC0gbGV2ZWwpICogMTMiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclszXUBnYWluX3JpZ2h0IjoiYmFzZSArICg3IC0gbGV2ZWwpICogMTAiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplcls0XUBnYWluX3JpZ2h0IjoiYmFzZSArICg3IC0gbGV2ZWwpICogOCIsImRhdGFbMF0vYXVkaW8tb3B0aW1pemVyLWJhbmRzWzBdL2JhbmRfb3B0aW1pemVyWzVdQGdhaW5fcmlnaHQiOiJiYXNlICsgKDcgLSBsZXZlbCkgKiA2IiwiZGF0YVswXS9hdWRpby1vcHRpbWl6ZXItYmFuZHNbMF0vYmFuZF9vcHRpbWl6ZXJbNl1AZ2Fpbl9yaWdodCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDQiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxMl1AZ2Fpbl9yaWdodCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDEiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxM11AZ2Fpbl9yaWdodCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDIiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxNF1AZ2Fpbl9yaWdodCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDMiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxNV1AZ2Fpbl9yaWdodCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDQiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxNl1AZ2Fpbl9yaWdodCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDUiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxN11AZ2Fpbl9yaWdodCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDYiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxOF1AZ2Fpbl9yaWdodCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDUiLCJkYXRhWzBdL2F1ZGlvLW9wdGltaXplci1iYW5kc1swXS9iYW5kX29wdGltaXplclsxOV1AZ2Fpbl9yaWdodCI6ImJhc2UgKyAoNyAtIGxldmVsKSAqIDMifX19fQ==-->
 <device_data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <format_version major="3" minor="9" maintenance="1"/>
   <tool_version major="3" minor="18" maintenance="0"/>
@@ -458,26 +458,26 @@
     <device_id id="speaker_15" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="141" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="234" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="328" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="469" gain_left="0" gain_right="-90"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-90"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="-110" gain_right="-110"/>
+        <band_optimizer frequency="141" gain_left="-78" gain_right="-78"/>
+        <band_optimizer frequency="234" gain_left="-54" gain_right="-54"/>
+        <band_optimizer frequency="328" gain_left="-40" gain_right="-60"/>
+        <band_optimizer frequency="469" gain_left="-24" gain_right="-124"/>
+        <band_optimizer frequency="656" gain_left="-48" gain_right="-108"/>
+        <band_optimizer frequency="844" gain_left="-102" gain_right="-122"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
-        <band_optimizer frequency="3000" gain_left="-60" gain_right="-45"/>
-        <band_optimizer frequency="3750" gain_left="-60" gain_right="-145"/>
-        <band_optimizer frequency="4688" gain_left="-30" gain_right="-55"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="0" gain_right="-40"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
+        <band_optimizer frequency="3750" gain_left="-33" gain_right="-118"/>
+        <band_optimizer frequency="4688" gain_left="-21" gain_right="-46"/>
+        <band_optimizer frequency="5813" gain_left="-64" gain_right="-64"/>
+        <band_optimizer frequency="7125" gain_left="-32" gain_right="-52"/>
+        <band_optimizer frequency="9000" gain_left="-10" gain_right="-70"/>
+        <band_optimizer frequency="11250" gain_left="-68" gain_right="-88"/>
+        <band_optimizer frequency="13875" gain_left="-40" gain_right="-40"/>
+        <band_optimizer frequency="19688" gain_left="-24" gain_right="-24"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -564,26 +564,26 @@
     <device_id id="speaker_14" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="10" gain_right="10"/>
-        <band_optimizer frequency="141" gain_left="10" gain_right="10"/>
-        <band_optimizer frequency="234" gain_left="10" gain_right="10"/>
-        <band_optimizer frequency="328" gain_left="5" gain_right="-15"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-90"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-90"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="-90" gain_right="-90"/>
+        <band_optimizer frequency="141" gain_left="-62" gain_right="-62"/>
+        <band_optimizer frequency="234" gain_left="-41" gain_right="-41"/>
+        <band_optimizer frequency="328" gain_left="-30" gain_right="-50"/>
+        <band_optimizer frequency="469" gain_left="-16" gain_right="-116"/>
+        <band_optimizer frequency="656" gain_left="-42" gain_right="-102"/>
+        <band_optimizer frequency="844" gain_left="-98" gain_right="-118"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
-        <band_optimizer frequency="3000" gain_left="-57" gain_right="-42"/>
-        <band_optimizer frequency="3750" gain_left="-50" gain_right="-135"/>
-        <band_optimizer frequency="4688" gain_left="-24" gain_right="-49"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="12" gain_right="-48"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
+        <band_optimizer frequency="3750" gain_left="-32" gain_right="-117"/>
+        <band_optimizer frequency="4688" gain_left="-19" gain_right="-44"/>
+        <band_optimizer frequency="5813" gain_left="-61" gain_right="-61"/>
+        <band_optimizer frequency="7125" gain_left="-28" gain_right="-48"/>
+        <band_optimizer frequency="9000" gain_left="-5" gain_right="-65"/>
+        <band_optimizer frequency="11250" gain_left="-62" gain_right="-82"/>
+        <band_optimizer frequency="13875" gain_left="-35" gain_right="-35"/>
+        <band_optimizer frequency="19688" gain_left="-21" gain_right="-21"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -665,26 +665,26 @@
     <device_id id="speaker_13" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="15" gain_right="15"/>
-        <band_optimizer frequency="141" gain_left="15" gain_right="15"/>
-        <band_optimizer frequency="234" gain_left="15" gain_right="15"/>
-        <band_optimizer frequency="328" gain_left="10" gain_right="-10"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-90"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-90"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="-70" gain_right="-70"/>
+        <band_optimizer frequency="141" gain_left="-46" gain_right="-46"/>
+        <band_optimizer frequency="234" gain_left="-28" gain_right="-28"/>
+        <band_optimizer frequency="328" gain_left="-20" gain_right="-40"/>
+        <band_optimizer frequency="469" gain_left="-8" gain_right="-108"/>
+        <band_optimizer frequency="656" gain_left="-36" gain_right="-96"/>
+        <band_optimizer frequency="844" gain_left="-94" gain_right="-114"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
-        <band_optimizer frequency="3000" gain_left="-54" gain_right="-39"/>
-        <band_optimizer frequency="3750" gain_left="-44" gain_right="-129"/>
-        <band_optimizer frequency="4688" gain_left="-18" gain_right="-43"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="19" gain_right="-41"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
+        <band_optimizer frequency="3750" gain_left="-31" gain_right="-116"/>
+        <band_optimizer frequency="4688" gain_left="-17" gain_right="-42"/>
+        <band_optimizer frequency="5813" gain_left="-58" gain_right="-58"/>
+        <band_optimizer frequency="7125" gain_left="-24" gain_right="-44"/>
+        <band_optimizer frequency="9000" gain_left="0" gain_right="-60"/>
+        <band_optimizer frequency="11250" gain_left="-56" gain_right="-76"/>
+        <band_optimizer frequency="13875" gain_left="-30" gain_right="-30"/>
+        <band_optimizer frequency="19688" gain_left="-18" gain_right="-18"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -766,26 +766,26 @@
     <device_id id="speaker_12" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="20" gain_right="20"/>
-        <band_optimizer frequency="141" gain_left="20" gain_right="20"/>
-        <band_optimizer frequency="234" gain_left="20" gain_right="20"/>
-        <band_optimizer frequency="328" gain_left="15" gain_right="-5"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-90"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-90"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="-50" gain_right="-50"/>
+        <band_optimizer frequency="141" gain_left="-30" gain_right="-30"/>
+        <band_optimizer frequency="234" gain_left="-15" gain_right="-15"/>
+        <band_optimizer frequency="328" gain_left="-10" gain_right="-30"/>
+        <band_optimizer frequency="469" gain_left="0" gain_right="-100"/>
+        <band_optimizer frequency="656" gain_left="-30" gain_right="-90"/>
+        <band_optimizer frequency="844" gain_left="-90" gain_right="-110"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
-        <band_optimizer frequency="3000" gain_left="-50" gain_right="-35"/>
-        <band_optimizer frequency="3750" gain_left="-37" gain_right="-122"/>
-        <band_optimizer frequency="4688" gain_left="-13" gain_right="-38"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="22" gain_right="-38"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
+        <band_optimizer frequency="3750" gain_left="-30" gain_right="-115"/>
+        <band_optimizer frequency="4688" gain_left="-15" gain_right="-40"/>
+        <band_optimizer frequency="5813" gain_left="-55" gain_right="-55"/>
+        <band_optimizer frequency="7125" gain_left="-20" gain_right="-40"/>
+        <band_optimizer frequency="9000" gain_left="5" gain_right="-55"/>
+        <band_optimizer frequency="11250" gain_left="-50" gain_right="-70"/>
+        <band_optimizer frequency="13875" gain_left="-25" gain_right="-25"/>
+        <band_optimizer frequency="19688" gain_left="-15" gain_right="-15"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -867,26 +867,26 @@
     <device_id id="speaker_11" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="25" gain_right="25"/>
-        <band_optimizer frequency="141" gain_left="25" gain_right="25"/>
-        <band_optimizer frequency="234" gain_left="25" gain_right="25"/>
-        <band_optimizer frequency="328" gain_left="20" gain_right="0"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-90"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-90"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="-30" gain_right="-30"/>
+        <band_optimizer frequency="141" gain_left="-14" gain_right="-14"/>
+        <band_optimizer frequency="234" gain_left="-2" gain_right="-2"/>
+        <band_optimizer frequency="328" gain_left="0" gain_right="-20"/>
+        <band_optimizer frequency="469" gain_left="8" gain_right="-92"/>
+        <band_optimizer frequency="656" gain_left="-24" gain_right="-84"/>
+        <band_optimizer frequency="844" gain_left="-86" gain_right="-106"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
-        <band_optimizer frequency="3000" gain_left="-47" gain_right="-32"/>
-        <band_optimizer frequency="3750" gain_left="-32" gain_right="-117"/>
-        <band_optimizer frequency="4688" gain_left="-8" gain_right="-33"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="25" gain_right="-35"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
+        <band_optimizer frequency="3750" gain_left="-29" gain_right="-114"/>
+        <band_optimizer frequency="4688" gain_left="-13" gain_right="-38"/>
+        <band_optimizer frequency="5813" gain_left="-52" gain_right="-52"/>
+        <band_optimizer frequency="7125" gain_left="-16" gain_right="-36"/>
+        <band_optimizer frequency="9000" gain_left="10" gain_right="-50"/>
+        <band_optimizer frequency="11250" gain_left="-44" gain_right="-64"/>
+        <band_optimizer frequency="13875" gain_left="-20" gain_right="-20"/>
+        <band_optimizer frequency="19688" gain_left="-12" gain_right="-12"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -968,26 +968,26 @@
     <device_id id="speaker_10" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="30" gain_right="30"/>
-        <band_optimizer frequency="141" gain_left="30" gain_right="30"/>
-        <band_optimizer frequency="234" gain_left="30" gain_right="30"/>
-        <band_optimizer frequency="328" gain_left="25" gain_right="5"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-85"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-85"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="-10" gain_right="-10"/>
+        <band_optimizer frequency="141" gain_left="2" gain_right="2"/>
+        <band_optimizer frequency="234" gain_left="11" gain_right="11"/>
+        <band_optimizer frequency="328" gain_left="10" gain_right="-10"/>
+        <band_optimizer frequency="469" gain_left="16" gain_right="-84"/>
+        <band_optimizer frequency="656" gain_left="-18" gain_right="-78"/>
+        <band_optimizer frequency="844" gain_left="-82" gain_right="-102"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
-        <band_optimizer frequency="3750" gain_left="-25" gain_right="-110"/>
-        <band_optimizer frequency="4688" gain_left="-5" gain_right="-30"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="30" gain_right="-30"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3750" gain_left="-28" gain_right="-113"/>
+        <band_optimizer frequency="4688" gain_left="-11" gain_right="-36"/>
+        <band_optimizer frequency="5813" gain_left="-49" gain_right="-49"/>
+        <band_optimizer frequency="7125" gain_left="-12" gain_right="-32"/>
+        <band_optimizer frequency="9000" gain_left="15" gain_right="-45"/>
+        <band_optimizer frequency="11250" gain_left="-38" gain_right="-58"/>
+        <band_optimizer frequency="13875" gain_left="-15" gain_right="-15"/>
+        <band_optimizer frequency="19688" gain_left="-9" gain_right="-9"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -1069,26 +1069,26 @@
     <device_id id="speaker_9" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="35" gain_right="35"/>
-        <band_optimizer frequency="141" gain_left="35" gain_right="35"/>
-        <band_optimizer frequency="234" gain_left="35" gain_right="35"/>
-        <band_optimizer frequency="328" gain_left="30" gain_right="10"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-80"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-80"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="10" gain_right="10"/>
+        <band_optimizer frequency="141" gain_left="18" gain_right="18"/>
+        <band_optimizer frequency="234" gain_left="24" gain_right="24"/>
+        <band_optimizer frequency="328" gain_left="20" gain_right="0"/>
+        <band_optimizer frequency="469" gain_left="24" gain_right="-76"/>
+        <band_optimizer frequency="656" gain_left="-12" gain_right="-72"/>
+        <band_optimizer frequency="844" gain_left="-78" gain_right="-98"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
-        <band_optimizer frequency="3750" gain_left="-25" gain_right="-110"/>
-        <band_optimizer frequency="4688" gain_left="-5" gain_right="-30"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="30" gain_right="-30"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3750" gain_left="-27" gain_right="-112"/>
+        <band_optimizer frequency="4688" gain_left="-9" gain_right="-34"/>
+        <band_optimizer frequency="5813" gain_left="-46" gain_right="-46"/>
+        <band_optimizer frequency="7125" gain_left="-8" gain_right="-28"/>
+        <band_optimizer frequency="9000" gain_left="20" gain_right="-40"/>
+        <band_optimizer frequency="11250" gain_left="-32" gain_right="-52"/>
+        <band_optimizer frequency="13875" gain_left="-10" gain_right="-10"/>
+        <band_optimizer frequency="19688" gain_left="-6" gain_right="-6"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -1170,26 +1170,26 @@
     <device_id id="speaker_8" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="45" gain_right="45"/>
-        <band_optimizer frequency="141" gain_left="45" gain_right="45"/>
-        <band_optimizer frequency="234" gain_left="45" gain_right="45"/>
-        <band_optimizer frequency="328" gain_left="40" gain_right="20"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-75"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-75"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="30" gain_right="30"/>
+        <band_optimizer frequency="141" gain_left="34" gain_right="34"/>
+        <band_optimizer frequency="234" gain_left="37" gain_right="37"/>
+        <band_optimizer frequency="328" gain_left="30" gain_right="10"/>
+        <band_optimizer frequency="469" gain_left="32" gain_right="-68"/>
+        <band_optimizer frequency="656" gain_left="-6" gain_right="-66"/>
+        <band_optimizer frequency="844" gain_left="-74" gain_right="-94"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
-        <band_optimizer frequency="3750" gain_left="-25" gain_right="-110"/>
-        <band_optimizer frequency="4688" gain_left="-5" gain_right="-30"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="30" gain_right="-30"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3750" gain_left="-26" gain_right="-111"/>
+        <band_optimizer frequency="4688" gain_left="-7" gain_right="-32"/>
+        <band_optimizer frequency="5813" gain_left="-43" gain_right="-43"/>
+        <band_optimizer frequency="7125" gain_left="-4" gain_right="-24"/>
+        <band_optimizer frequency="9000" gain_left="25" gain_right="-35"/>
+        <band_optimizer frequency="11250" gain_left="-26" gain_right="-46"/>
+        <band_optimizer frequency="13875" gain_left="-5" gain_right="-5"/>
+        <band_optimizer frequency="19688" gain_left="-3" gain_right="-3"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -1275,11 +1275,11 @@
         <band_optimizer frequency="141" gain_left="50" gain_right="50"/>
         <band_optimizer frequency="234" gain_left="50" gain_right="50"/>
         <band_optimizer frequency="328" gain_left="40" gain_right="20"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-70"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-70"/>
+        <band_optimizer frequency="469" gain_left="40" gain_right="-60"/>
+        <band_optimizer frequency="656" gain_left="0" gain_right="-60"/>
         <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
@@ -1372,26 +1372,26 @@
     <device_id id="speaker_6" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="55" gain_right="55"/>
-        <band_optimizer frequency="141" gain_left="55" gain_right="55"/>
-        <band_optimizer frequency="234" gain_left="55" gain_right="55"/>
-        <band_optimizer frequency="328" gain_left="45" gain_right="25"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-65"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-65"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="70" gain_right="70"/>
+        <band_optimizer frequency="141" gain_left="66" gain_right="66"/>
+        <band_optimizer frequency="234" gain_left="63" gain_right="63"/>
+        <band_optimizer frequency="328" gain_left="50" gain_right="30"/>
+        <band_optimizer frequency="469" gain_left="48" gain_right="-52"/>
+        <band_optimizer frequency="656" gain_left="6" gain_right="-54"/>
+        <band_optimizer frequency="844" gain_left="-66" gain_right="-86"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
-        <band_optimizer frequency="3750" gain_left="-25" gain_right="-110"/>
-        <band_optimizer frequency="4688" gain_left="-5" gain_right="-30"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="30" gain_right="-30"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3750" gain_left="-24" gain_right="-109"/>
+        <band_optimizer frequency="4688" gain_left="-3" gain_right="-28"/>
+        <band_optimizer frequency="5813" gain_left="-37" gain_right="-37"/>
+        <band_optimizer frequency="7125" gain_left="4" gain_right="-16"/>
+        <band_optimizer frequency="9000" gain_left="35" gain_right="-25"/>
+        <band_optimizer frequency="11250" gain_left="-14" gain_right="-34"/>
+        <band_optimizer frequency="13875" gain_left="5" gain_right="5"/>
+        <band_optimizer frequency="19688" gain_left="3" gain_right="3"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -1473,26 +1473,26 @@
     <device_id id="speaker_5" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="60" gain_right="60"/>
-        <band_optimizer frequency="141" gain_left="60" gain_right="60"/>
-        <band_optimizer frequency="234" gain_left="60" gain_right="60"/>
-        <band_optimizer frequency="328" gain_left="50" gain_right="30"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-60"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-60"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="90" gain_right="90"/>
+        <band_optimizer frequency="141" gain_left="82" gain_right="82"/>
+        <band_optimizer frequency="234" gain_left="76" gain_right="76"/>
+        <band_optimizer frequency="328" gain_left="60" gain_right="40"/>
+        <band_optimizer frequency="469" gain_left="56" gain_right="-44"/>
+        <band_optimizer frequency="656" gain_left="12" gain_right="-48"/>
+        <band_optimizer frequency="844" gain_left="-62" gain_right="-82"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
-        <band_optimizer frequency="3750" gain_left="-25" gain_right="-110"/>
-        <band_optimizer frequency="4688" gain_left="-5" gain_right="-30"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="30" gain_right="-30"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3750" gain_left="-23" gain_right="-108"/>
+        <band_optimizer frequency="4688" gain_left="-1" gain_right="-26"/>
+        <band_optimizer frequency="5813" gain_left="-34" gain_right="-34"/>
+        <band_optimizer frequency="7125" gain_left="8" gain_right="-12"/>
+        <band_optimizer frequency="9000" gain_left="40" gain_right="-20"/>
+        <band_optimizer frequency="11250" gain_left="-8" gain_right="-28"/>
+        <band_optimizer frequency="13875" gain_left="10" gain_right="10"/>
+        <band_optimizer frequency="19688" gain_left="6" gain_right="6"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -1579,26 +1579,26 @@
     <device_id id="speaker_4" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="70" gain_right="70"/>
-        <band_optimizer frequency="141" gain_left="70" gain_right="70"/>
-        <band_optimizer frequency="234" gain_left="70" gain_right="70"/>
-        <band_optimizer frequency="328" gain_left="55" gain_right="35"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-60"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-60"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="110" gain_right="110"/>
+        <band_optimizer frequency="141" gain_left="98" gain_right="98"/>
+        <band_optimizer frequency="234" gain_left="89" gain_right="89"/>
+        <band_optimizer frequency="328" gain_left="70" gain_right="50"/>
+        <band_optimizer frequency="469" gain_left="64" gain_right="-36"/>
+        <band_optimizer frequency="656" gain_left="18" gain_right="-42"/>
+        <band_optimizer frequency="844" gain_left="-58" gain_right="-78"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
-        <band_optimizer frequency="3750" gain_left="-25" gain_right="-110"/>
-        <band_optimizer frequency="4688" gain_left="-5" gain_right="-30"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="30" gain_right="-30"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3750" gain_left="-22" gain_right="-107"/>
+        <band_optimizer frequency="4688" gain_left="1" gain_right="-24"/>
+        <band_optimizer frequency="5813" gain_left="-31" gain_right="-31"/>
+        <band_optimizer frequency="7125" gain_left="12" gain_right="-8"/>
+        <band_optimizer frequency="9000" gain_left="45" gain_right="-15"/>
+        <band_optimizer frequency="11250" gain_left="-2" gain_right="-22"/>
+        <band_optimizer frequency="13875" gain_left="15" gain_right="15"/>
+        <band_optimizer frequency="19688" gain_left="9" gain_right="9"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -1685,26 +1685,26 @@
     <device_id id="speaker_3" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="80" gain_right="80"/>
-        <band_optimizer frequency="141" gain_left="80" gain_right="80"/>
-        <band_optimizer frequency="234" gain_left="80" gain_right="80"/>
-        <band_optimizer frequency="328" gain_left="60" gain_right="40"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-60"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-60"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="130" gain_right="130"/>
+        <band_optimizer frequency="141" gain_left="114" gain_right="114"/>
+        <band_optimizer frequency="234" gain_left="102" gain_right="102"/>
+        <band_optimizer frequency="328" gain_left="80" gain_right="60"/>
+        <band_optimizer frequency="469" gain_left="72" gain_right="-28"/>
+        <band_optimizer frequency="656" gain_left="24" gain_right="-36"/>
+        <band_optimizer frequency="844" gain_left="-54" gain_right="-74"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
-        <band_optimizer frequency="3750" gain_left="-25" gain_right="-110"/>
-        <band_optimizer frequency="4688" gain_left="-5" gain_right="-30"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="30" gain_right="-30"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3750" gain_left="-21" gain_right="-106"/>
+        <band_optimizer frequency="4688" gain_left="3" gain_right="-22"/>
+        <band_optimizer frequency="5813" gain_left="-28" gain_right="-28"/>
+        <band_optimizer frequency="7125" gain_left="16" gain_right="-4"/>
+        <band_optimizer frequency="9000" gain_left="50" gain_right="-10"/>
+        <band_optimizer frequency="11250" gain_left="4" gain_right="-16"/>
+        <band_optimizer frequency="13875" gain_left="20" gain_right="20"/>
+        <band_optimizer frequency="19688" gain_left="12" gain_right="12"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -1791,26 +1791,26 @@
     <device_id id="speaker_2" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="90" gain_right="90"/>
-        <band_optimizer frequency="141" gain_left="90" gain_right="90"/>
-        <band_optimizer frequency="234" gain_left="90" gain_right="90"/>
-        <band_optimizer frequency="328" gain_left="70" gain_right="50"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-60"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-60"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="47" gain_left="150" gain_right="150"/>
+        <band_optimizer frequency="141" gain_left="130" gain_right="130"/>
+        <band_optimizer frequency="234" gain_left="115" gain_right="115"/>
+        <band_optimizer frequency="328" gain_left="90" gain_right="70"/>
+        <band_optimizer frequency="469" gain_left="80" gain_right="-20"/>
+        <band_optimizer frequency="656" gain_left="30" gain_right="-30"/>
+        <band_optimizer frequency="844" gain_left="-50" gain_right="-70"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
-        <band_optimizer frequency="3750" gain_left="-25" gain_right="-110"/>
-        <band_optimizer frequency="4688" gain_left="-5" gain_right="-30"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="30" gain_right="-30"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3750" gain_left="-20" gain_right="-105"/>
+        <band_optimizer frequency="4688" gain_left="5" gain_right="-20"/>
+        <band_optimizer frequency="5813" gain_left="-25" gain_right="-25"/>
+        <band_optimizer frequency="7125" gain_left="20" gain_right="0"/>
+        <band_optimizer frequency="9000" gain_left="55" gain_right="-5"/>
+        <band_optimizer frequency="11250" gain_left="10" gain_right="-10"/>
+        <band_optimizer frequency="13875" gain_left="25" gain_right="25"/>
+        <band_optimizer frequency="19688" gain_left="15" gain_right="15"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
@@ -1897,26 +1897,26 @@
     <device_id id="speaker_1" endpoint_port="internal_speaker"/>
     <data>
       <audio-optimizer-bands>
-        <band_optimizer frequency="47" gain_left="140" gain_right="140"/>
-        <band_optimizer frequency="141" gain_left="140" gain_right="140"/>
-        <band_optimizer frequency="234" gain_left="140" gain_right="140"/>
+        <band_optimizer frequency="47" gain_left="170" gain_right="170"/>
+        <band_optimizer frequency="141" gain_left="146" gain_right="146"/>
+        <band_optimizer frequency="234" gain_left="128" gain_right="128"/>
         <band_optimizer frequency="328" gain_left="100" gain_right="80"/>
-        <band_optimizer frequency="469" gain_left="40" gain_right="-60"/>
-        <band_optimizer frequency="656" gain_left="0" gain_right="-60"/>
-        <band_optimizer frequency="844" gain_left="-70" gain_right="-90"/>
+        <band_optimizer frequency="469" gain_left="88" gain_right="-12"/>
+        <band_optimizer frequency="656" gain_left="36" gain_right="-24"/>
+        <band_optimizer frequency="844" gain_left="-46" gain_right="-66"/>
         <band_optimizer frequency="1031" gain_left="-50" gain_right="-55"/>
-        <band_optimizer frequency="1313" gain_left="-90" gain_right="-50"/>
+        <band_optimizer frequency="1313" gain_left="-50" gain_right="-50"/>
         <band_optimizer frequency="1688" gain_left="-30" gain_right="-20"/>
         <band_optimizer frequency="2250" gain_left="-25" gain_right="0"/>
         <band_optimizer frequency="3000" gain_left="-45" gain_right="-30"/>
-        <band_optimizer frequency="3750" gain_left="-25" gain_right="-110"/>
-        <band_optimizer frequency="4688" gain_left="-5" gain_right="-30"/>
-        <band_optimizer frequency="5813" gain_left="-40" gain_right="-40"/>
-        <band_optimizer frequency="7125" gain_left="0" gain_right="-20"/>
-        <band_optimizer frequency="9000" gain_left="30" gain_right="-30"/>
-        <band_optimizer frequency="11250" gain_left="-20" gain_right="-40"/>
-        <band_optimizer frequency="13875" gain_left="0" gain_right="0"/>
-        <band_optimizer frequency="19688" gain_left="0" gain_right="0"/>
+        <band_optimizer frequency="3750" gain_left="-19" gain_right="-104"/>
+        <band_optimizer frequency="4688" gain_left="7" gain_right="-18"/>
+        <band_optimizer frequency="5813" gain_left="-22" gain_right="-22"/>
+        <band_optimizer frequency="7125" gain_left="24" gain_right="4"/>
+        <band_optimizer frequency="9000" gain_left="60" gain_right="0"/>
+        <band_optimizer frequency="11250" gain_left="16" gain_right="-4"/>
+        <band_optimizer frequency="13875" gain_left="30" gain_right="30"/>
+        <band_optimizer frequency="19688" gain_left="18" gain_right="18"/>
       </audio-optimizer-bands>
       <regulator-tuning>
         <band_regulator frequency="47" threshold_low="-192" threshold_high="0" isolated_band="false"/>
