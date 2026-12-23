@@ -124,8 +124,18 @@ device_setup() {
     ui_print "- 设备: Pro Max ($device)"
     sed -i '/<!-- FLAG:DEVICE pudding START -->/,/<!-- FLAG:DEVICE pudding END -->/d' \
       "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
+    sed -i '/<!-- FLAG:DEVICE byron START -->/,/<!-- FLAG:DEVICE byron END -->/d' \
+      "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
   elif [ "$device" = "pandora" ] || [ "$device" = "pudding" ]; then
     ui_print "- 设备: 非 Pro Max ($device)"
+    sed -i '/<!-- FLAG:DEVICE popsicle START -->/,/<!-- FLAG:DEVICE popsicle END -->/d' \
+      "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
+    sed -i '/<!-- FLAG:DEVICE byron START -->/,/<!-- FLAG:DEVICE byron END -->/d' \
+      "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
+  elif [ "$device" = "byron" ]; then
+    ui_print "- 设备: Max ($device)"
+    sed -i '/<!-- FLAG:DEVICE pudding START -->/,/<!-- FLAG:DEVICE pudding END -->/d' \
+      "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
     sed -i '/<!-- FLAG:DEVICE popsicle START -->/,/<!-- FLAG:DEVICE popsicle END -->/d' \
       "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
   else
