@@ -134,6 +134,8 @@ device_setup() {
       "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
   elif [ "$device" = "byron" ]; then
     ui_print "- 设备: Max ($device)"
+    ui_print "- 暂未适配 1115+1115 扬声器组合，已禁用调音文件，仅解锁低延时功能可用"
+    mv "$MODPATH/odm/etc/dolby/dax-default.xml" "$MODPATH/odm/etc/dolby/dax-default.xml.bak"
     sed -i '/<!-- FLAG:DEVICE pudding START -->/,/<!-- FLAG:DEVICE pudding END -->/d' \
       "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
     sed -i '/<!-- FLAG:DEVICE popsicle START -->/,/<!-- FLAG:DEVICE popsicle END -->/d' \
