@@ -1,0 +1,93 @@
+name: Mi17Audio Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+jobs:
+  release:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout module
+        uses: actions/checkout@v6
+        with:
+          path: module
+
+      - name: Checkout hyper-audio-rs
+        uses: actions/checkout@v6
+        with:
+          repository: ${{ github.repository_owner }}/hyper-audio-rs
+          path: hyper-audio-rs
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          toolchain: stable-x86_64-msvc
+          targets: aarch64-linux-android
+
+      - name: Setup Android NDK
+        uses: android-actions/setup-android@v4
+
+      - name: Rust cache
+        uses: swatinem/rust-cache@v2
+        with:
+          cache-all-crates: "true"
+
+      - name: Install cargo-ndk
+        run: cargo install cargo-ndk
+
+      - name: Build
+        run: ./module/build.ps1
+
+      - name: Resolve release tag
+        id: tag
+        shell: pwsh
+        run: |
+          if ("${{ github.ref_type }}" -eq "tag") {
+            $tag = "${{ github.ref_name }}"
+          } else {
+            $version = (Select-String -Path "module/module.prop" -Pattern '^version=').Line.Split('=')[1].Trim()
+            $tag = "v$version"
+          }
+          "tag=$tag" >> $env:GITHUB_OUTPUT
+
+      - name: Read release notes from changelog.md
+        id: changelog
+        shell: pwsh
+        run: |
+          $tag = "${{ steps.tag.outputs.tag }}"
+          $tagVersion = $tag -replace '^v', ''
+          $lines = Get-Content "module/changelog.md" -Encoding UTF8
+          $body = @()
+          $capturing = $false
+          $found = $false
+          foreach ($line in $lines) {
+            if ($line -match '^##\s+') {
+              if ($capturing) { break }
+              $title = ($line -replace '^##\s+', '').Trim()
+              if (($title -replace '^v', '') -eq $tagVersion) {
+                $capturing = $true
+                $found = $true
+              }
+              continue
+            }
+            if ($capturing) { $body += $line }
+          }
+          if (-not $found -or ($body -join '').Trim().Length -eq 0) {
+            $body = $lines
+          }
+          (($body -join "`n").Trim() + "`n") | Set-Content -Path "release-body.md" -Encoding UTF8
+          "path=release-body.md" >> $env:GITHUB_OUTPUT
+
+      - name: Upload release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.tag.outputs.tag }}
+          name: ${{ steps.tag.outputs.tag }}
+          body_path: ${{ steps.changelog.outputs.path }}
+          files: ./module/Mi17Audio.zip

@@ -44,7 +44,7 @@ jobs:
         run: ./module/build.ps1
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Mi17Audio
           path: ./module/Mi17Audio.zip
