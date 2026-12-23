@@ -1,7 +1,9 @@
+# <!-- FLAG:ULL START -->
 # Enable HyperOS 4 MMAP
 persist.vendor.audio.aaudio.support=true
 # Disable RAW whitelist
 vendor.audio.ull.playback.support=true
+# <!-- FLAG:ULL END -->
 
 # Disable Dolby low volume bypass
 ro.vendor.dolby.dap_bypassed_on_tiny_volume=false

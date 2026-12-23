@@ -118,16 +118,6 @@ replace_targets() {
   done
 }
 
-remove_files() {
-  replace_targets \
-    "system/lib64 system/system_ext/lib64 system/vendor/lib64 odm/vendor/lib64" \
-    "libaudioclientimpl.so libaudioflingerimpl.so libaudiopolicyserviceimpl.so libmiaudiopolicymanager.so"
-
-  replace_targets \
-    "system/etc/audio system/system_ext/etc/audio system/vendor/etc/audio odm/etc/audio" \
-    "audio_lowpower_app_list.xml"
-}
-
 device_setup() {
   device=$(getprop ro.product.device)
   if [ "$device" = "popsicle" ]; then
@@ -143,11 +133,36 @@ device_setup() {
   fi
 }
 
-remove_files
+replace_targets \
+    "system/etc/audio system/system_ext/etc/audio system/vendor/etc/audio odm/etc/audio" \
+    "audio_lowpower_app_list.xml"
+
 device_setup
-set_permissions
 # ui_print "- config.toml is located in /data/adb/modules/Mi17Audio/"
 ui_print "- config.toml 位于 /data/adb/modules/Mi17Audio/"
+
+handle_choice \
+    "是否解锁超低延时/独占音频" \
+    "否" \
+    "是" \
+    "10"
+choice=$?
+if [ "$choice" -eq 0 ]; then
+    rm -f "$MODPATH/service.sh"
+    rm -rf "$MODPATH/system/lib64/"
+    sed -i '/# <!-- FLAG:ULL START -->/,/# <!-- FLAG:ULL END -->/d' \
+        "$MODPATH/system.prop"
+    sed -i '/<!-- FLAG:ULL START -->/,/<!-- FLAG:ULL END -->/d' \
+        "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
+    set_permissions
+    exit 0
+elif [ "$choice" -eq 1 ]; then
+    replace_targets \
+        "system/lib64 system/system_ext/lib64 system/vendor/lib64 odm/vendor/lib64" \
+        "libaudioclientimpl.so libaudioflingerimpl.so libaudiopolicyserviceimpl.so libmiaudiopolicymanager.so"
+fi
+
+sleep 1
 
 handle_choice \
     "超低延时通路是否绕过 DSP, 延时最低但听感较差" \
@@ -161,3 +176,6 @@ if [ "$choice" -eq 0 ]; then
 # elif [ "$choice" -eq 1 ]; then
 #     ui_print "bypass cirrus dsp in ultra low latency"
 fi
+
+set_permissions
+exit 0
