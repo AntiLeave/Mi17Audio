@@ -3,6 +3,9 @@ persist.vendor.audio.aaudio.support=true
 # Disable RAW whitelist
 vendor.audio.ull.playback.support=true
 
+# Disable Dolby low volume bypass
+ro.vendor.dolby.dap_bypassed_on_tiny_volume=false
+
 # Low latency configuration
 aaudio.mmap_policy=2
 aaudio.mmap_exclusive_policy=3
