@@ -127,7 +127,7 @@ device_setup() {
     sed -i '/<!-- FLAG:DEVICE byron START -->/,/<!-- FLAG:DEVICE byron END -->/d' \
       "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
   elif [ "$device" = "pandora" ] || [ "$device" = "pudding" ]; then
-    ui_print "- 设备: 非 Pro Max ($device)"
+    ui_print "- 设备: Standard ($device)"
     sed -i '/<!-- FLAG:DEVICE popsicle START -->/,/<!-- FLAG:DEVICE popsicle END -->/d' \
       "$MODPATH/odm/etc/audio/sku_canoe/resourcemanager_canoe_mtp.xml"
     sed -i '/<!-- FLAG:DEVICE byron START -->/,/<!-- FLAG:DEVICE byron END -->/d' \
