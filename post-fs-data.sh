@@ -2,7 +2,8 @@ MODPATH=${0%/*}
 
 # MODPATH=/data/adb/modules/Mi17Audio
 
-for i in `/bin/find $MODPATH/odm -type f -printf "%P "`; do
-    /bin/mount /$MODPATH/odm/$i /odm/$i
-    restorecon /odm/$i
+cd "$MODPATH"
+for i in `/bin/find odm system -type f -printf "%p "`; do
+    /bin/mount "$MODPATH/$i" "/$i"
+    restorecon "/$i"
 done
