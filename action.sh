@@ -28,14 +28,11 @@ while true; do
                 echo " "
                 echo " -- restarting service: "
                 echo " $serv "
-                su -c setprop sys.audio.restart.hal 1
-                sleep 1
-                su -c killall "$serv"
-                sleep 1
-                su -c "$serv" &
+                setprop sys.audio.restart.hal 1
+                killall "$serv"
             done
         else
-            su -c setprop sys.audio.restart.hal 1
+            setprop sys.audio.restart.hal 1
         fi
 
         echo " "
