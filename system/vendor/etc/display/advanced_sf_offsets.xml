@@ -1,0 +1,98 @@
+<?xml version="1.0" ?>
+<!--
+  OPD2413 / OPD2409 (vendor.display.target.version=6) display scheduling overlay.
+  Tuned work durations: app gets almost the whole frame before SF wakes near
+  the end of the cycle; SF keeps ~1.2-1.3ms to compose and commit before the
+  next vsync.  App phase stays ~0.4-0.5ms after vsync.
+  Values are valid for all Device versions so the overlay is robust across
+  target.version changes.
+-->
+<AdvancedSfOffsetSetting>
+    <DeviceSettingList>
+        <DefaultDevice version="1"/>
+        <Device version="1">
+            <FpsOffsetMap fps="20" SfDurationPercentage="3" AppDuration="48000000"/>
+            <FpsOffsetMap fps="24" SfDurationPercentage="3" AppDuration="40000000"/>
+            <FpsOffsetMap fps="30" SfDurationPercentage="4" AppDuration="31500000"/>
+            <FpsOffsetMap fps="40" SfDurationPercentage="5" AppDuration="23250000"/>
+            <FpsOffsetMap fps="48" SfDurationPercentage="6" AppDuration="19100000"/>
+            <FpsOffsetMap fps="50" SfDurationPercentage="6" AppDuration="18300000"/>
+            <FpsOffsetMap fps="60" SfDurationPercentage="7" AppDuration="15000000"/>
+            <FpsOffsetMap fps="90" SfDurationPercentage="11" AppDuration="9400000"/>
+            <FpsOffsetMap fps="120" SfDurationPercentage="14" AppDuration="6700000"/>
+            <FpsOffsetMap fps="144" SfDurationPercentage="17" AppDuration="5300000"/>
+            <FpsOffsetMap fps="180" SfDurationPercentage="20" AppDuration="4000000"/>
+            <FpsOffsetMap fps="240" SfDurationPercentage="25" AppDuration="2680000"/>
+        </Device>
+        <Device version="2">
+            <FpsOffsetMap fps="20" SfDurationPercentage="3" AppDuration="48000000"/>
+            <FpsOffsetMap fps="24" SfDurationPercentage="3" AppDuration="40000000"/>
+            <FpsOffsetMap fps="30" SfDurationPercentage="4" AppDuration="31500000"/>
+            <FpsOffsetMap fps="40" SfDurationPercentage="5" AppDuration="23250000"/>
+            <FpsOffsetMap fps="48" SfDurationPercentage="6" AppDuration="19100000"/>
+            <FpsOffsetMap fps="50" SfDurationPercentage="6" AppDuration="18300000"/>
+            <FpsOffsetMap fps="60" SfDurationPercentage="7" AppDuration="15000000"/>
+            <FpsOffsetMap fps="90" SfDurationPercentage="11" AppDuration="9400000"/>
+            <FpsOffsetMap fps="120" SfDurationPercentage="14" AppDuration="6700000"/>
+            <FpsOffsetMap fps="144" SfDurationPercentage="17" AppDuration="5300000"/>
+            <FpsOffsetMap fps="180" SfDurationPercentage="20" AppDuration="4000000"/>
+            <FpsOffsetMap fps="240" SfDurationPercentage="25" AppDuration="2680000"/>
+        </Device>
+        <Device version="3">
+            <FpsOffsetMap fps="20" SfDurationPercentage="3" AppDuration="48000000"/>
+            <FpsOffsetMap fps="24" SfDurationPercentage="3" AppDuration="40000000"/>
+            <FpsOffsetMap fps="30" SfDurationPercentage="4" AppDuration="31500000"/>
+            <FpsOffsetMap fps="40" SfDurationPercentage="5" AppDuration="23250000"/>
+            <FpsOffsetMap fps="48" SfDurationPercentage="6" AppDuration="19100000"/>
+            <FpsOffsetMap fps="50" SfDurationPercentage="6" AppDuration="18300000"/>
+            <FpsOffsetMap fps="60" SfDurationPercentage="7" AppDuration="15000000"/>
+            <FpsOffsetMap fps="90" SfDurationPercentage="11" AppDuration="9400000"/>
+            <FpsOffsetMap fps="120" SfDurationPercentage="14" AppDuration="6700000"/>
+            <FpsOffsetMap fps="144" SfDurationPercentage="17" AppDuration="5300000"/>
+            <FpsOffsetMap fps="180" SfDurationPercentage="20" AppDuration="4000000"/>
+            <FpsOffsetMap fps="240" SfDurationPercentage="25" AppDuration="2680000"/>
+        </Device>
+        <Device version="4">
+            <FpsOffsetMap fps="20" SfDurationPercentage="3" AppDuration="48000000"/>
+            <FpsOffsetMap fps="24" SfDurationPercentage="3" AppDuration="40000000"/>
+            <FpsOffsetMap fps="30" SfDurationPercentage="4" AppDuration="31500000"/>
+            <FpsOffsetMap fps="40" SfDurationPercentage="5" AppDuration="23250000"/>
+            <FpsOffsetMap fps="48" SfDurationPercentage="6" AppDuration="19100000"/>
+            <FpsOffsetMap fps="50" SfDurationPercentage="6" AppDuration="18300000"/>
+            <FpsOffsetMap fps="60" SfDurationPercentage="7" AppDuration="15000000"/>
+            <FpsOffsetMap fps="90" SfDurationPercentage="11" AppDuration="9400000"/>
+            <FpsOffsetMap fps="120" SfDurationPercentage="14" AppDuration="6700000"/>
+            <FpsOffsetMap fps="144" SfDurationPercentage="17" AppDuration="5300000"/>
+            <FpsOffsetMap fps="180" SfDurationPercentage="20" AppDuration="4000000"/>
+            <FpsOffsetMap fps="240" SfDurationPercentage="25" AppDuration="2680000"/>
+        </Device>
+        <Device version="5">
+            <FpsOffsetMap fps="20" SfDurationPercentage="3" AppDuration="48000000"/>
+            <FpsOffsetMap fps="24" SfDurationPercentage="3" AppDuration="40000000"/>
+            <FpsOffsetMap fps="30" SfDurationPercentage="4" AppDuration="31500000"/>
+            <FpsOffsetMap fps="40" SfDurationPercentage="5" AppDuration="23250000"/>
+            <FpsOffsetMap fps="48" SfDurationPercentage="6" AppDuration="19100000"/>
+            <FpsOffsetMap fps="50" SfDurationPercentage="6" AppDuration="18300000"/>
+            <FpsOffsetMap fps="60" SfDurationPercentage="7" AppDuration="15000000"/>
+            <FpsOffsetMap fps="90" SfDurationPercentage="11" AppDuration="9400000"/>
+            <FpsOffsetMap fps="120" SfDurationPercentage="14" AppDuration="6700000"/>
+            <FpsOffsetMap fps="144" SfDurationPercentage="17" AppDuration="5300000"/>
+            <FpsOffsetMap fps="180" SfDurationPercentage="20" AppDuration="4000000"/>
+            <FpsOffsetMap fps="240" SfDurationPercentage="25" AppDuration="2680000"/>
+        </Device>
+        <Device version="6">
+            <FpsOffsetMap fps="20" SfDurationPercentage="3" AppDuration="48000000"/>
+            <FpsOffsetMap fps="24" SfDurationPercentage="3" AppDuration="40000000"/>
+            <FpsOffsetMap fps="30" SfDurationPercentage="4" AppDuration="31500000"/>
+            <FpsOffsetMap fps="40" SfDurationPercentage="5" AppDuration="23250000"/>
+            <FpsOffsetMap fps="48" SfDurationPercentage="6" AppDuration="19100000"/>
+            <FpsOffsetMap fps="50" SfDurationPercentage="6" AppDuration="18300000"/>
+            <FpsOffsetMap fps="60" SfDurationPercentage="7" AppDuration="15000000"/>
+            <FpsOffsetMap fps="90" SfDurationPercentage="11" AppDuration="9400000"/>
+            <FpsOffsetMap fps="120" SfDurationPercentage="14" AppDuration="6700000"/>
+            <FpsOffsetMap fps="144" SfDurationPercentage="17" AppDuration="5300000"/>
+            <FpsOffsetMap fps="180" SfDurationPercentage="20" AppDuration="4000000"/>
+            <FpsOffsetMap fps="240" SfDurationPercentage="25" AppDuration="2680000"/>
+        </Device>
+    </DeviceSettingList>
+</AdvancedSfOffsetSetting>
