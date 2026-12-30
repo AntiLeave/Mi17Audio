@@ -60,6 +60,7 @@
         <!-- FLAG:DEVICE popsicle END -->
         <!-- FLAG:DEVICE byron START -->
         <param key="upd_virtual_port" value ="false" />
+        <param key="haptics_through_wsa" value ="true" />
         <!-- FLAG:DEVICE byron END -->
         <param key="dummy_dev_enable" value ="true" />
     </config_params>
